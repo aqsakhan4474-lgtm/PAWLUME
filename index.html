@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAWLUME · Every stray deserves a soft landing</title>
+<meta name="description" content="PAWLUME brings stray cat rescue, adoption, fostering, sponsorship, feeding, medical help and donations together in one place.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+
+  <div class="wrap nav-in">
+    <a class="logo" href="#/home">🐾 <b>PAW</b>LUME</a>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+    <nav class="links" id="links">
+      <a href="#/home" data-p="home">Home</a>
+      <a href="#/report" data-p="report" class="sos">🚑 Rescue</a>
+      <a href="#/adopt" data-p="adopt">Adopt</a>
+      <div class="dd">
+        <button data-dd>Get involved ▾</button>
+        <div class="ddm">
+          <a href="#/foster" data-p="foster">Foster care</a>
+          <a href="#/sponsor" data-p="sponsor">Sponsor a cat</a>
+          <a href="#/volunteer" data-p="volunteer">Volunteer</a>
+          <a href="#/feeding" data-p="feeding">Feeding network</a>
+        </div>
+      </div>
+      <div class="dd">
+        <button data-dd>Cat care ▾</button>
+        <div class="ddm">
+          <a href="#/medical" data-p="medical">Medical help</a>
+          <a href="#/missing" data-p="missing">Missing cats</a>
+          <a href="#/awareness" data-p="awareness">Care awareness</a>
+          <a href="#/stories" data-p="stories">Success stories</a>
+        </div>
+      </div>
+      <a href="#/map" data-p="map">Cat map</a>
+      <a href="#/donate" data-p="donate" class="btn sm">💝 Donate</a>
+      <span id="navAuth"></span>
+    </nav>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#/home">🐾 <b>PAW</b>LUME</a><p>One home for every stray cat service: rescue, adoption, care and community.</p><p class="muted">Emergency helpline: <b>+91 98765 43210</b><br>help@pawlume.org</p></div>
+    <div><h4>Rescue</h4><a href="#/report">Report a cat</a><a href="#/medical">Medical help</a><a href="#/missing">Missing cats</a><a href="#/map">Cat map</a></div>
+    <div><h4>Support</h4><a href="#/adopt">Adopt</a><a href="#/foster">Foster</a><a href="#/sponsor">Sponsor</a><a href="#/donate">Donate</a></div>
+    <div><h4>Community</h4><a href="#/volunteer">Volunteer</a><a href="#/feeding">Feeding network</a><a href="#/awareness">Care awareness</a><a href="#/stories">Success stories</a></div>
+  </div>
+  <p class="copy">© 2026 PAWLUME Animal Welfare Trust · Made with love for the little ones 🐱</p>
+</footer>
+
+<div id="toasts"></div>
+<div class="modal" id="modal"><div class="modal-box"><button class="x" id="mx" aria-label="Close">×</button><div id="mbody"></div></div></div>
+<script src="db.js"></script>
+<script src="app.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>
